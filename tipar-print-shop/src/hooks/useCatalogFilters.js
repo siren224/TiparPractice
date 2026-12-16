@@ -35,7 +35,6 @@ export function useCatalogFilters(products) {
   const [filters, setFilters] = useState(loadFilters);
   const [params, setParams] = useSearchParams();
 
-  // Пришли со ссылки (?category=… или ?search=…): применяем и чистим адрес
   useEffect(() => {
     if (!params.has("category") && !params.has("search")) return;
     setFilters((f) => ({

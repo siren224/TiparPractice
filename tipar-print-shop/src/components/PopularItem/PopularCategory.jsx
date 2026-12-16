@@ -2,10 +2,30 @@ import ProductCategory from "./ProductCategory.jsx";
 import { Link } from "react-router-dom";
 
 const category = [
-  { id: 1, name: "Рекламная продукция", category: "Рекламная", image: "/categories/c5.svg" },
-  { id: 2, name: "Календари", category: "Календарная", image: "/categories/c2.svg" },
-  { id: 3, name: "Визитки и корпоративная", category: "Корпоративная", image: "/categories/c4.svg" },
-  { id: 4, name: "Этикетки", category: "Этикеточная", image: "/categories/c7.svg" },
+  {
+    id: 1,
+    name: "Рекламная продукция",
+    category: "Рекламная",
+    image: "/categories/promotional_products.jpg",
+  },
+  {
+    id: 2,
+    name: "Календари",
+    category: "Календарная",
+    image: "/categories/calendar.jpg",
+  },
+  {
+    id: 3,
+    name: "Визитки и корпоративная",
+    category: "Корпоративная",
+    image: "/categories/business_cards.jpg",
+  },
+  {
+    id: 4,
+    name: "Этикетки",
+    category: "Этикеточная",
+    image: "/categories/labels.jpg",
+  },
 ];
 
 function PopularCategory() {

@@ -30,7 +30,8 @@ function validate(f, product) {
 
   const qty = Number(f.quantity);
   if (!f.quantity) e.quantity = "Укажите тираж";
-  else if (!Number.isInteger(qty) || qty <= 0) e.quantity = "Целое число больше 0";
+  else if (!Number.isInteger(qty) || qty <= 0)
+    e.quantity = "Целое число больше 0";
   else if (product && qty < product.minQuantity)
     e.quantity = `Минимальный тираж: ${product.minQuantity} шт.`;
   else if (qty > 1000000) e.quantity = "Слишком большой тираж";
@@ -55,7 +56,11 @@ function validate(f, product) {
 
   const digits = f.phone.replace(/\D/g, "");
   if (!f.phone.trim()) e.phone = "Введите телефон";
-  else if (!/^\+?[\d\s()-]+$/.test(f.phone.trim()) || digits.length < 8 || digits.length > 15)
+  else if (
+    !/^\+?[\d\s()-]+$/.test(f.phone.trim()) ||
+    digits.length < 8 ||
+    digits.length > 15
+  )
     e.phone = "Телефон в формате +373 777 12 345";
 
   const email = f.email.trim();
@@ -90,7 +95,10 @@ function OrderForm({ products }) {
   const [created, setCreated] = useState(null);
 
   const product = available.find((p) => p.id === form.productId);
-  const total = product && Number(form.quantity) > 0 ? product.price * Number(form.quantity) : 0;
+  const total =
+    product && Number(form.quantity) > 0
+      ? product.price * Number(form.quantity)
+      : 0;
 
   const fieldClass = (name) =>
     `${base} ${errors[name] ? "border-red-500" : "border-line focus:border-primary"}`;
@@ -108,9 +116,13 @@ function OrderForm({ products }) {
       };
     }
     setForm(next);
-    // Пересчитываем только те ошибки, которые уже показаны, и текущее поле
-    const fresh = validate(next, available.find((x) => x.id === next.productId));
-    const shown = Object.keys(errors).filter((k) => errors[k]).concat(name === "productId" ? [name] : []);
+    const fresh = validate(
+      next,
+      available.find((x) => x.id === next.productId),
+    );
+    const shown = Object.keys(errors)
+      .filter((k) => errors[k])
+      .concat(name === "productId" ? [name] : []);
     setErrors(Object.fromEntries(shown.map((k) => [k, fresh[k]])));
   }
 
@@ -133,7 +145,6 @@ function OrderForm({ products }) {
     setSaving(true);
     setError("");
     try {
-      // json-server сам выдаёт длинный случайный id, поэтому номер заявки считаем отдельно
       const all = await api.orders.getAll();
       const number = Math.max(0, ...all.map((o) => o.number ?? 0)) + 1;
       const order = await api.orders.create({

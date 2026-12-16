@@ -1,6 +1,6 @@
 import HeroContent from "./HeroContent.jsx";
 import HeroMedia from "./HeroMedia.jsx";
-import heroImage from "../../assets/hero.svg";
+import heroImage from "../../assets/hero_logo.jpg";
 
 function Hero({ count }) {
   return (

@@ -1,4 +1,3 @@
-// Учебная заглушка авторизации: данные админа лежат в коде, без сервера.
 const KEY = "tiparAdmin";
 const ADMIN = { login: "admin", password: "tipar2026" };
 
