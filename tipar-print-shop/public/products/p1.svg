@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Бланки офсетные">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#g)"/>
+<g transform="translate(0,-10)"><rect x="170" y="70" width="260" height="340" rx="14" fill="#ffffff" stroke="#0369a1" stroke-width="6"/>
+<rect x="200" y="105" width="90" height="16" rx="8" fill="#0369a1"/>
+<rect x="200" y="150" width="160" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="184" width="200" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="218" width="200" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="252" width="160" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="286" width="200" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="320" width="200" height="9" rx="4" fill="#0369a1" opacity=".35"/><rect x="200" y="354" width="160" height="9" rx="4" fill="#0369a1" opacity=".35"/>
+<circle cx="372" cy="362" r="26" fill="none" stroke="#0369a1" stroke-width="5"/><circle cx="372" cy="362" r="12" fill="#0369a1" opacity=".5"/></g>
+<text x="300" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#0369a1">Бланки офсетные</text>
+</svg>

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --page: #f5f8fb;
+  --surface: #ffffff;
+  --surface-2: #e8eff6;
+  --ink: #0f1b2a;
+  --muted: #5b6b7c;
+  --line: #d9e2ec;
+  --primary: #0369a1;
+  --accent: #0369a1;
+}
+
+.dark {
+  --page: #0b1220;
+  --surface: #121c2e;
+  --surface-2: #1a2740;
+  --ink: #eaf1f8;
+  --muted: #93a4b8;
+  --line: #24344d;
+  --primary: #0369a1;
+  --accent: #38bdf8;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body { background: var(--page); color: var(--ink); }
+  *, ::after, ::before {border-color: var(--line); }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) transparent;
+}

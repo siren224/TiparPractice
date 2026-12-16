@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Упаковочная">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef3c7"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="600" height="600" fill="url(#g)"/>
+<g transform="translate(0,-10)"><path d="M300 110 L460 180 L460 360 L300 430 L140 360 L140 180 Z" fill="#ffffff" stroke="#a16207" stroke-width="6" stroke-linejoin="round"/>
+<path d="M140 180 L300 250 L460 180 M300 250 L300 430" fill="none" stroke="#a16207" stroke-width="6" stroke-linejoin="round"/>
+<path d="M220 145 L380 215 L380 262 L220 192 Z" fill="#a16207" opacity=".35"/></g>
+
+</svg>
