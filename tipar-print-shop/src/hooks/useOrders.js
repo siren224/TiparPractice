@@ -1,0 +1,17 @@
+import { api } from "../api/index.js";
+import useResource from "./useResource.js";
+
+export function useOrders() {
+  const {
+    data: orders,
+    setData: setOrders,
+    ...resource
+  } = useResource(api.orders.getAll);
+
+  const changeStatus = async (id, status) => {
+    const updated = await api.orders.update(id, { status });
+    setOrders((prev) => prev.map((b) => (b.id === id ? updated : b)));
+  };
+
+  return { orders, ...resource, changeStatus };
+}
