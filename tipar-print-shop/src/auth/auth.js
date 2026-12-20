@@ -1,5 +1,5 @@
 const KEY = "tiparAdmin";
-const ADMIN = { login: "admin", password: "tipar2026" };
+const ADMIN = { login: "admin", password: "admin" };
 
 export const isAdmin = () => {
   try {
