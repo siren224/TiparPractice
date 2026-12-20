@@ -401,7 +401,7 @@
       "comment": "Макет приложу в письме",
       "createdAt": "2026-12-10",
       "status": "done",
-      "total": 275.0
+      "total": 275
     },
     {
       "id": "2",
@@ -417,7 +417,7 @@
       "comment": "",
       "createdAt": "2026-12-11",
       "status": "in_progress",
-      "total": 750.0
+      "total": 750
     },
     {
       "id": "3",
@@ -449,7 +449,7 @@
       "comment": "",
       "createdAt": "2026-12-13",
       "status": "new",
-      "total": 600.0
+      "total": 600
     },
     {
       "id": "5",
@@ -465,7 +465,7 @@
       "comment": "Текст пришлю позже",
       "createdAt": "2026-12-14",
       "status": "new",
-      "total": 96.0
+      "total": 96
     },
     {
       "id": "6",
@@ -481,7 +481,7 @@
       "comment": "24 страницы",
       "createdAt": "2026-12-15",
       "status": "new",
-      "total": 1950.0
+      "total": 1950
     },
     {
       "id": "7",
@@ -497,7 +497,28 @@
       "comment": "",
       "createdAt": "2026-12-09",
       "status": "done",
-      "total": 384.0
+      "total": 384
     }
-  ]
+  ],
+  "users": [
+    {
+      "id": "1",
+      "login": "admin",
+      "name": "Администратор",
+      "role": "admin",
+      "salt": "a3f1c9e07b2d4a58",
+      "passwordHash": "e76f52b02810f2900a3806b1caa0ce1e179b6773e017a18f8ce1fc661bc39f17",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "login": "test_user",
+      "name": "Test",
+      "role": "user",
+      "salt": "07ed248467e90ee1",
+      "passwordHash": "39075f98e60b3b358a46267776a77f0ccf76da2cfb0865aff8bdfdb166f1e939",
+      "createdAt": "2026-12-20",
+      "id": "FYM3-g7vpss"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

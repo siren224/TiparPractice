@@ -1,12 +1,13 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Menu, X, User, ShoppingBag } from "lucide-react";
+import { Menu, X, User, LogOut, ShoppingBag } from "lucide-react";
 import Navigation from "./Navigation.jsx";
 import HeaderActions from "./HeaderActions.jsx";
 import Brand from "./Brand.jsx";
 import Search from "./Search.jsx";
 import NavItem from "./NavItem.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
+import { useAuth } from "../../auth/useAuth.js";
 
 const iconBtn =
   "flex h-10 w-10 items-center justify-center rounded-lg border border-line bg-surface cursor-pointer hover:bg-surface-2 transition";
@@ -14,6 +15,7 @@ const iconBtn =
 function Header() {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
+  const { user, isAdmin, loading, signOut } = useAuth();
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-surface md:bg-surface/80 backdrop-blur-md">
@@ -33,9 +35,21 @@ function Header() {
             <ThemeToggle />
 
             <div className="flex items-center gap-2 md:hidden">
-              <Link to="/login" aria-label="Войти" className={iconBtn}>
-                <User className="h-5 w-5" />
-              </Link>
+              {!loading &&
+                (user ? (
+                  <button
+                    type="button"
+                    onClick={signOut}
+                    aria-label="Выйти"
+                    className={iconBtn}
+                  >
+                    <LogOut className="h-5 w-5" />
+                  </button>
+                ) : (
+                  <Link to="/login" aria-label="Войти" className={iconBtn}>
+                    <User className="h-5 w-5" />
+                  </Link>
+                ))}
               <Link to="/order" aria-label="Заявка" className={iconBtn}>
                 <ShoppingBag className="h-5 w-5 cursor-pointer" />
               </Link>
@@ -57,12 +71,22 @@ function Header() {
           <div className="md:hidden mt-4 flex flex-col gap-3 pb-2">
             <Search onDone={close} />
             <Navigation vertical onNavigate={close} />
-            <NavItem
-              label="Админ-панель"
-              path="/admin"
-              vertical
-              onClick={close}
-            />
+            {!loading && !user && (
+              <NavItem
+                label="Регистрация"
+                path="/register"
+                vertical
+                onClick={close}
+              />
+            )}
+            {isAdmin && (
+              <NavItem
+                label="Админ-панель"
+                path="/admin"
+                vertical
+                onClick={close}
+              />
+            )}
           </div>
         )}
       </div>

@@ -4,6 +4,7 @@ import HomePage from "./components/pages/HomePage.jsx";
 import CatalogPage from "./components/pages/CatalogPage.jsx";
 import ProductPage from "./components/pages/ProductPage.jsx";
 import LoginPage from "./components/pages/LoginPage.jsx";
+import RegisterPage from "./components/pages/RegisterPage.jsx";
 import OrderPage from "./components/pages/OrderPage.jsx";
 import NotFoundPage from "./components/pages/NotFoundPage.jsx";
 import AdminLayout from "./components/Layout/AdminLayout.jsx";
@@ -22,6 +23,7 @@ function App() {
         <Route path="/product/:id" element={<ProductPage />} />
         <Route path="/order" element={<OrderPage />} />
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
       </Route>
 
       <Route path="/admin" element={<AdminLayout />}>

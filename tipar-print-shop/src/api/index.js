@@ -30,4 +30,9 @@ export const api = {
   products: createResource("products"),
   categories: createResource("categories"),
   orders: createResource("orders"),
+  users: {
+    ...createResource("users"),
+    findByLogin: (login) =>
+      request(`/users?login=${encodeURIComponent(login)}`),
+  },
 };
