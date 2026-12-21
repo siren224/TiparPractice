@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "bitrix": "node --env-file=.env server/bitrix.js",
     "build": "tsc -b && vite build",
     "server": "json-server db.json -p 3001",
     "lint": "eslint .",
@@ -12,6 +13,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
     "lucide-react": "^1.70.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

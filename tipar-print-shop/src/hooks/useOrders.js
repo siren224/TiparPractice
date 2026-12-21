@@ -10,6 +10,8 @@ export function useOrders() {
 
   const changeStatus = async (id, status) => {
     const updated = await api.orders.update(id, { status });
+    if (updated.bitrixLeadId)
+      syncStatus(updated.bitrixLeadId, status).catch(() => {});
     setOrders((prev) => prev.map((b) => (b.id === id ? updated : b)));
   };
 
