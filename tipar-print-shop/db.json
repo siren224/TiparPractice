@@ -41,8 +41,14 @@
       "price": 0.35,
       "minQuantity": 500,
       "leadDays": 3,
-      "formats": ["А4", "А5"],
-      "papers": ["Офсет 80 г/м²", "Офсет 100 г/м²"],
+      "formats": [
+        "А4",
+        "А5"
+      ],
+      "papers": [
+        "Офсет 80 г/м²",
+        "Офсет 100 г/м²"
+      ],
       "description": "Односторонние и двусторонние бланки для документооборота.",
       "image": "/products/offset_form.jpg",
       "available": true
@@ -54,8 +60,14 @@
       "price": 1.8,
       "minQuantity": 100,
       "leadDays": 5,
-      "formats": ["А4", "А5"],
-      "papers": ["Самокопирующая 2 слоя", "Самокопирующая 3 слоя"],
+      "formats": [
+        "А4",
+        "А5"
+      ],
+      "papers": [
+        "Самокопирующая 2 слоя",
+        "Самокопирующая 3 слоя"
+      ],
       "description": "Накладные, счета, квитанции с нумерацией и перфорацией.",
       "image": "/products/blank_selfcopy.jpg",
       "available": true
@@ -67,8 +79,13 @@
       "price": 0.9,
       "minQuantity": 250,
       "leadDays": 4,
-      "formats": ["А4"],
-      "papers": ["Офсет 90 г/м²", "Дизайнерская бумага 120 г/м²"],
+      "formats": [
+        "А4"
+      ],
+      "papers": [
+        "Офсет 90 г/м²",
+        "Дизайнерская бумага 120 г/м²"
+      ],
       "description": "Бланки компании в фирменном стиле, цветная печать.",
       "image": "/products/logo_blank.jpg",
       "available": true
@@ -80,8 +97,14 @@
       "price": 38,
       "minQuantity": 50,
       "leadDays": 10,
-      "formats": ["А3", "А2"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А3",
+        "А2"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Перекидные календари на пружине с вашим дизайном.",
       "image": "/products/wall_calendar.webp",
       "available": true
@@ -93,8 +116,12 @@
       "price": 14,
       "minQuantity": 100,
       "leadDays": 7,
-      "formats": ["210×100 мм"],
-      "papers": ["Мелованный картон 250 г/м²"],
+      "formats": [
+        "210×100 мм"
+      ],
+      "papers": [
+        "Мелованный картон 250 г/м²"
+      ],
       "description": "Настольный календарь-домик с фирменной символикой.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPuJQl3ketZSAU5xkxj1xZddTOyIpIvmY1nfcXEBWp8O4f-mHP7qokTOiT&s=10",
       "available": true
@@ -106,8 +133,13 @@
       "price": 22,
       "minQuantity": 100,
       "leadDays": 8,
-      "formats": ["Стандарт, 3 блока"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "Стандарт, 3 блока"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Настенный календарь «трио» с подвижной шкалой.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUd8PbcAIXF_L18_VDdNMYmaSqoKRVfcoBaMqK2msKgpYMDeQsrXSqH0c&s=10",
       "available": true
@@ -119,8 +151,12 @@
       "price": 0.8,
       "minQuantity": 500,
       "leadDays": 4,
-      "formats": ["70×100 мм"],
-      "papers": ["Картон 300 г/м²"],
+      "formats": [
+        "70×100 мм"
+      ],
+      "papers": [
+        "Картон 300 г/м²"
+      ],
       "description": "Недорогая сувенирная продукция для раздачи клиентам.",
       "image": "https://static.wow2print.com/storage/253/content/image/13645438926adb13c96295b5.89079197.webp",
       "available": true
@@ -132,8 +168,14 @@
       "price": 95,
       "minQuantity": 20,
       "leadDays": 14,
-      "formats": ["А5", "А4"],
-      "papers": ["Офсет 80 г/м²", "Мелованная 115 г/м²"],
+      "formats": [
+        "А5",
+        "А4"
+      ],
+      "papers": [
+        "Офсет 80 г/м²",
+        "Мелованная 115 г/м²"
+      ],
       "description": "Тиражи книг с твёрдым переплётом и тиснением на обложке.",
       "image": "https://tipar.ru/assets/components/gallery/connector.php?action=web/phpthumb&ctx=web&w=500&h=500&zc=0&far=&q=90&src=%2Fassets%2Fgallery%2F1%2F7.jpg",
       "available": true
@@ -145,8 +187,14 @@
       "price": 6.5,
       "minQuantity": 100,
       "leadDays": 6,
-      "formats": ["А5", "А4"],
-      "papers": ["Мелованная 115 г/м²", "Мелованная 130 г/м²"],
+      "formats": [
+        "А5",
+        "А4"
+      ],
+      "papers": [
+        "Мелованная 115 г/м²",
+        "Мелованная 130 г/м²"
+      ],
       "description": "Скрепление скобой, обложка и блок из разной бумаги.",
       "image": "https://static.wow2print.com/storage/322/gallery/image/46380879962548bec7e6081.42964012.jpeg",
       "available": true
@@ -158,8 +206,14 @@
       "price": 7.5,
       "minQuantity": 200,
       "leadDays": 7,
-      "formats": ["А4", "А3 (газета)"],
-      "papers": ["Газетная 45 г/м²", "Мелованная 90 г/м²"],
+      "formats": [
+        "А4",
+        "А3 (газета)"
+      ],
+      "papers": [
+        "Газетная 45 г/м²",
+        "Мелованная 90 г/м²"
+      ],
       "description": "Периодические издания офсетной и цифровой печатью.",
       "image": "https://img.magnific.com/free-photo/pile-old-newspapers-magazines_1101-736.jpg?semt=ais_hybrid&w=740&q=80",
       "available": true
@@ -171,8 +225,14 @@
       "price": 24,
       "minQuantity": 50,
       "leadDays": 10,
-      "formats": ["А4", "А5"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А4",
+        "А5"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Каталоги продукции на пружине или с клеевым скреплением.",
       "image": "https://sealmag.uz/upload/iblock/7f1/a0a6s7koja5sewey1c87b0sikw8drsg5.jpg",
       "available": true
@@ -184,8 +244,13 @@
       "price": 0.55,
       "minQuantity": 100,
       "leadDays": 2,
-      "formats": ["90×50 мм"],
-      "papers": ["Мелованный картон 300 г/м²", "Дизайнерский картон 300 г/м²"],
+      "formats": [
+        "90×50 мм"
+      ],
+      "papers": [
+        "Мелованный картон 300 г/м²",
+        "Дизайнерский картон 300 г/м²"
+      ],
       "description": "Односторонние и двусторонние визитки, ламинация и лак.",
       "image": "https://56cifra.ru/_astro/cover.B_QbhQjV_3cLTg.webp",
       "available": true
@@ -197,8 +262,12 @@
       "price": 12,
       "minQuantity": 100,
       "leadDays": 10,
-      "formats": ["А4 с клапаном"],
-      "papers": ["Картон 300 г/м²"],
+      "formats": [
+        "А4 с клапаном"
+      ],
+      "papers": [
+        "Картон 300 г/м²"
+      ],
       "description": "Презентационные папки с высечкой и УФ-лаком.",
       "image": "https://images.prom.ua/1779169045_kartonnye-papki-s.jpg",
       "available": true
@@ -210,8 +279,13 @@
       "price": 1.2,
       "minQuantity": 500,
       "leadDays": 5,
-      "formats": ["Е65 (DL)", "С5"],
-      "papers": ["Офсет 90 г/м²"],
+      "formats": [
+        "Е65 (DL)",
+        "С5"
+      ],
+      "papers": [
+        "Офсет 90 г/м²"
+      ],
       "description": "Конверты с логотипом и реквизитами компании.",
       "image": "https://genlogo.com/templates/genlogo_rus/img/advanture/genlogo_konvert_1.jpg",
       "available": true
@@ -223,8 +297,14 @@
       "price": 8,
       "minQuantity": 50,
       "leadDays": 6,
-      "formats": ["А6", "А5"],
-      "papers": ["Офсет 80 г/м²", "Офсет 100 г/м²"],
+      "formats": [
+        "А6",
+        "А5"
+      ],
+      "papers": [
+        "Офсет 80 г/м²",
+        "Офсет 100 г/м²"
+      ],
       "description": "Блокноты на склейке или пружине с обложкой по макету.",
       "image": "https://s.a-5.ru/p/cd/63/1e51d389f32428bb.jpg",
       "available": true
@@ -236,8 +316,15 @@
       "price": 0.25,
       "minQuantity": 500,
       "leadDays": 2,
-      "formats": ["А6", "А5", "А4"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А6",
+        "А5",
+        "А4"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Рекламные листовки, цифровая и офсетная печать.",
       "image": "https://static1.wow2print.com/storage/65/gallery/image/16394840628bfde2f2f2b4.26218224.webp",
       "available": true
@@ -249,8 +336,14 @@
       "price": 0.95,
       "minQuantity": 300,
       "leadDays": 4,
-      "formats": ["А4, 2 фальца", "Еврофлаер"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А4, 2 фальца",
+        "Еврофлаер"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Буклеты с фальцовкой и биговкой.",
       "image": "https://pressroll.ru/upload/medialibrary/bcd/bcdf4e935835e7387be4ad577b72d7c9.jpg",
       "available": true
@@ -262,8 +355,15 @@
       "price": 4.5,
       "minQuantity": 50,
       "leadDays": 3,
-      "formats": ["А3", "А2", "А1"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А3",
+        "А2",
+        "А1"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Постеры и афиши для рекламных кампаний.",
       "image": "https://img.magnific.com/free-vector/modern-holographic-forms-sale-poster-template_742173-16977.jpg?semt=ais_hybrid&w=740&q=80",
       "available": true
@@ -275,8 +375,14 @@
       "price": 0.3,
       "minQuantity": 500,
       "leadDays": 2,
-      "formats": ["А6", "Еврофлаер 99×210 мм"],
-      "papers": ["Мелованная 130 г/м²", "Мелованная 170 г/м²"],
+      "formats": [
+        "А6",
+        "Еврофлаер 99×210 мм"
+      ],
+      "papers": [
+        "Мелованная 130 г/м²",
+        "Мелованная 170 г/м²"
+      ],
       "description": "Небольшие раздаточные материалы для акций.",
       "image": "https://policolor.md/storage/Products/%D0%A4%D0%BB%D0%B0%D0%B5%D1%80%D1%8B/flaer5.jpg",
       "available": true
@@ -288,8 +394,13 @@
       "price": 5.5,
       "minQuantity": 200,
       "leadDays": 12,
-      "formats": ["По размерам клиента"],
-      "papers": ["Картон 300 г/м²", "Микрогофрокартон"],
+      "formats": [
+        "По размерам клиента"
+      ],
+      "papers": [
+        "Картон 300 г/м²",
+        "Микрогофрокартон"
+      ],
       "description": "Упаковка сложной формы с высечкой и биговкой.",
       "image": "https://upack-liner.ru/wp-content/uploads/2019/06/visethka1-300x248.jpg",
       "available": true
@@ -301,8 +412,15 @@
       "price": 9,
       "minQuantity": 100,
       "leadDays": 10,
-      "formats": ["Малый", "Средний", "Большой"],
-      "papers": ["Крафт 100 г/м²", "Мелованный картон 200 г/м²"],
+      "formats": [
+        "Малый",
+        "Средний",
+        "Большой"
+      ],
+      "papers": [
+        "Крафт 100 г/м²",
+        "Мелованный картон 200 г/м²"
+      ],
       "description": "Пакеты с логотипом и ручками из шнура.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHPKiN_Wz5uR4DFpMSTEIK6QuAdjy-UZHj71BF9baqQ2_AA3PTwjnUIW1W&s=10",
       "available": true
@@ -314,8 +432,13 @@
       "price": 14,
       "minQuantity": 100,
       "leadDays": 14,
-      "formats": ["Малая", "Средняя"],
-      "papers": ["Картон 350 г/м²"],
+      "formats": [
+        "Малая",
+        "Средняя"
+      ],
+      "papers": [
+        "Картон 350 г/м²"
+      ],
       "description": "Подарочная упаковка с тиснением. Временно не принимаем заказы.",
       "image": "https://homeandyou.md/image/cache/catalog/JJA/222464_1-624x624.jpg",
       "available": false
@@ -327,8 +450,15 @@
       "price": 0.12,
       "minQuantity": 1000,
       "leadDays": 5,
-      "formats": ["40×60 мм", "58×40 мм", "По размерам клиента"],
-      "papers": ["Самоклеящаяся бумага", "Самоклеящаяся плёнка"],
+      "formats": [
+        "40×60 мм",
+        "58×40 мм",
+        "По размерам клиента"
+      ],
+      "papers": [
+        "Самоклеящаяся бумага",
+        "Самоклеящаяся плёнка"
+      ],
       "description": "Этикетки в листах или рулонах, любая форма.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAvJbESNZyLDTOW0IxqJIfeWaPq8NLAt9FBZf4LfXwXNHMwbmjapMq09Td&s=10",
       "available": true
@@ -340,8 +470,14 @@
       "price": 0.45,
       "minQuantity": 1000,
       "leadDays": 7,
-      "formats": ["70×90 мм", "По размерам клиента"],
-      "papers": ["Самоклеящаяся бумага", "Влагостойкая бумага"],
+      "formats": [
+        "70×90 мм",
+        "По размерам клиента"
+      ],
+      "papers": [
+        "Самоклеящаяся бумага",
+        "Влагостойкая бумага"
+      ],
       "description": "Этикетки для вина, соков и напитков.",
       "image": "https://sticker-label.ru/wp-content/uploads/2021/05/dlya-butylok.jpg",
       "available": true
@@ -353,8 +489,14 @@
       "price": 120,
       "minQuantity": 1,
       "leadDays": 2,
-      "formats": ["Круглая Ø40 мм", "Круглая Ø42 мм", "Прямоугольная"],
-      "papers": ["Полимерная оснастка"],
+      "formats": [
+        "Круглая Ø40 мм",
+        "Круглая Ø42 мм",
+        "Прямоугольная"
+      ],
+      "papers": [
+        "Полимерная оснастка"
+      ],
       "description": "Печати и штампы по макету или образцу.",
       "image": "https://stamps-factory.com.ua/images/content/20110707154121.png",
       "available": true
@@ -366,8 +508,13 @@
       "price": 3.2,
       "minQuantity": 50,
       "leadDays": 4,
-      "formats": ["А6", "Еврооткрытка"],
-      "papers": ["Дизайнерский картон 300 г/м²"],
+      "formats": [
+        "А6",
+        "Еврооткрытка"
+      ],
+      "papers": [
+        "Дизайнерский картон 300 г/м²"
+      ],
       "description": "Пригласительные на свадьбы, юбилеи и корпоративы.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF3SApcBytHCZYKCkxjkoLKIAYNyJzCE7t9Zb0_wIp6A&s=10",
       "available": true
@@ -379,8 +526,13 @@
       "price": 2.4,
       "minQuantity": 20,
       "leadDays": 3,
-      "formats": ["А4"],
-      "papers": ["Мелованный картон 250 г/м²", "Дизайнерская бумага 170 г/м²"],
+      "formats": [
+        "А4"
+      ],
+      "papers": [
+        "Мелованный картон 250 г/м²",
+        "Дизайнерская бумага 170 г/м²"
+      ],
       "description": "Грамоты, благодарности, сертификаты.",
       "image": "https://nagradion.ru/50544/diplomy.jpg",
       "available": true
@@ -498,6 +650,22 @@
       "createdAt": "2026-12-09",
       "status": "done",
       "total": 384
+    },
+    {
+      "number": 8,
+      "client": "Дмитрий Нагиев",
+      "phone": "+373 778 92 812",
+      "email": "",
+      "productId": "16",
+      "quantity": 500,
+      "format": "А6",
+      "paper": "Мелованная 130 г/м²",
+      "deadline": "2026-12-25",
+      "comment": "сделайте к сроку",
+      "createdAt": "2026-12-21",
+      "status": "new",
+      "total": 125,
+      "id": "FHki3D-8XpU"
     }
   ],
   "users": [
@@ -518,6 +686,15 @@
       "passwordHash": "39075f98e60b3b358a46267776a77f0ccf76da2cfb0865aff8bdfdb166f1e939",
       "createdAt": "2026-12-20",
       "id": "FYM3-g7vpss"
+    },
+    {
+      "login": "dima",
+      "name": "Дмитрий",
+      "role": "user",
+      "salt": "1ad2c665002b6cb5",
+      "passwordHash": "28f8acf22d5d015bd824d2652e29c28aa41925be2ddc5a1993145abf9a55e8a3",
+      "createdAt": "2026-12-21",
+      "id": "V4ATZNxYRo4"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

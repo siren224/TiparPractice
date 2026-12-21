@@ -163,7 +163,7 @@ function OrderForm({ products }) {
         status: "new",
         total: Math.round(total * 100) / 100,
       });
-      sendToBitrix(order, product).catch(() => {});
+      sendToBitrix(order, product).catch(console.error);
       setCreated(order);
     } catch (err) {
       setError(err.message);

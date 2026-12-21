@@ -17,7 +17,7 @@ export async function sendToBitrix(order, product) {
     ...order,
     productName: product.name,
   });
-  return api.orders.update(order.id, { bitrixId: leadId });
+  return api.orders.update(order.id, { bitrixLeadId: leadId });
 }
 
 export const syncStatus = (leadId, status) =>

@@ -25,3 +25,5 @@ tmp_orders.html
 *.njsproj
 *.sln
 *.sw?
+
+.env

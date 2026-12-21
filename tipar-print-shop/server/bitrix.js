@@ -1,4 +1,4 @@
-import express from "expess";
+import express from "express";
 import cors from "cors";
 
 const HOOK = process.env.B24_HOOK;
@@ -35,7 +35,7 @@ app.post("/api/bitrix/lead", async (req, res) => {
 });
 
 const STATUS = { new: "NEW", in_progress: "IN_PROCESS", done: "CONVERTED" };
-app.post("api/bitrix/status", async (req, res) => {
+app.post("/api/bitrix/status", async (req, res) => {
   const { leadId, status } = req.body;
   try {
     await b24("crm.lead.update", {
