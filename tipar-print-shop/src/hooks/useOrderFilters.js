@@ -8,8 +8,8 @@ export function useOrderFilters(orders, products) {
   const reset = () => setFilters(defaultFilters);
 
   const query = filters.search.trim().toLowerCase();
-  const productName = (b) =>
-    products.find((s) => s.id === b.productId)?.name ?? "";
+  const names = new Map(products.map((s) => [s.id, s.name]));
+  const productName = (b) => names.get(b.productId) ?? "";
 
   const visible = orders
     .filter((b) => filters.status === "all" || b.status === filters.status)

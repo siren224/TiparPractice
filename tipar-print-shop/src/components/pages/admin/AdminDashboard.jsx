@@ -43,20 +43,27 @@ function AdminDashboard() {
     reloadOrders();
   };
 
-  const sum = (list) => list.reduce((total, o) => total + o.total, 0);
+  let revenue = 0;
+  let expected = 0;
+  let newCount = 0;
+  let doneCount = 0;
+  for (const o of orders) {
+    if (o.status === "done") {
+      revenue += o.total;
+      doneCount++;
+    } else expected += o.total;
+    if (o.status === "new") newCount++;
+  }
 
-  const done = orders.filter((b) => b.status === "done");
-  const active = orders.filter((b) => b.status !== "done");
-  const newCount = orders.filter((b) => b.status === "new").length;
-  const revenue = sum(done);
-  const expected = sum(active);
-  const availableCount = products.filter((s) => s.available).length;
+  let availableCount = 0;
+  const perCategory = new Map();
+  for (const s of products) {
+    if (s.available) availableCount++;
+    perCategory.set(s.category, (perCategory.get(s.category) ?? 0) + 1);
+  }
 
   const chartData = categories
-    .map((c) => ({
-      label: c.name,
-      value: products.filter((s) => s.category === c.name).length,
-    }))
+    .map((c) => ({ label: c.name, value: perCategory.get(c.name) ?? 0 }))
     .sort((a, b) => b.value - a.value);
 
   return (
@@ -73,13 +80,13 @@ function AdminDashboard() {
           icon={Wallet}
           label="Выручка"
           value={show(formatPrice(revenue))}
-          hint={ready ? `Выполнено заявок: ${done.length}` : ""}
+          hint={ready ? `Выполнено заявок: ${doneCount}` : ""}
         />
         <StatCard
           icon={Hourglass}
           label="Ожидается"
           value={show(formatPrice(expected))}
-          hint={ready ? `Заявок в работе: ${active.length}` : ""}
+          hint={ready ? `Заявок в работе: ${orders.length - doneCount}` : ""}
         />
         <StatCard
           icon={ClipboardList}
