@@ -1,7 +1,11 @@
 import express from "express";
 import cors from "cors";
 
-const HOOK = process.env.B24_HOOK;
+const HOOK = (process.env.B24_HOOK || "").replace(/\/?$/, "/");
+if (!process.env.B24_HOOK) {
+  console.error("B24_HOOK не задан: создайте .env с адресом вебхука");
+  process.exit(1);
+}
 const app = express();
 app.use(cors(), express.json());
 
@@ -11,15 +15,28 @@ async function b24(method, payload) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(payload),
   });
-  const data = await r.json();
-  if (data.error) throw new Error(data.error_description || data.error);
+  const text = await r.text();
+  let data;
+  try {
+    data = JSON.parse(text);
+  } catch {
+    throw new Error(
+      `Битрикс ответил не JSON (HTTP ${r.status}), проверьте адрес вебхука`,
+    );
+  }
+  if (data.error || data.error_description || data.result === undefined)
+    throw new Error(
+      `${data.error ?? "ошибка"}: ${data.error_description ?? "пустой ответ"}`,
+    );
   return data.result;
 }
 
 app.post("/api/bitrix/lead", async (req, res) => {
   const o = req.body;
   const fields = {
-    TITLE: `Заявка №${o.number}: ${o.productName}`,
+    TITLE: `Заявка №${o.number} от ${o.createdAt}: ${o.productName}`,
+    ORIGINATOR_ID: "tipar-site",
+    ORIGIN_ID: String(o.id),
     NAME: o.client,
     PHONE: [{ VALUE: o.phone, VALUE_TYPE: "WORK" }],
     OPPORTUNITY: o.total,

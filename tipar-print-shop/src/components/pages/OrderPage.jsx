@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { CheckCircle2 } from "lucide-react";
 import { api } from "../../api/index.js";
+import { sendToBitrix } from "../../api/bitrix.js";
 import { useProducts } from "../../hooks/useProducts.js";
 import { formatPrice, todayIso } from "../../utils/format.js";
 import Card from "../ui/Card.jsx";

@@ -8,7 +8,10 @@ async function post(path, body) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
-  if (!res.ok) throw new Error("Битрикс24 недоступен");
+  if (!res.ok) {
+    const e = await res.json().catch(() => ({}));
+    throw new Error(e.error || "Прокси Битрикса недоступен");
+  }
   return res.json();
 }
 

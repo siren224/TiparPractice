@@ -653,48 +653,52 @@
     },
     {
       "number": 8,
-      "client": "Дмитрий Нагиев",
-      "phone": "+373 778 92 812",
+      "client": "Алёна",
+      "phone": "+373 778 76 894",
       "email": "",
-      "productId": "16",
-      "quantity": 500,
-      "format": "А6",
-      "paper": "Мелованная 130 г/м²",
-      "deadline": "2026-12-25",
-      "comment": "сделайте к сроку",
+      "productId": "21",
+      "quantity": 100,
+      "format": "Средний",
+      "paper": "Мелованный картон 200 г/м²",
+      "deadline": "2027-01-01",
+      "comment": "",
       "createdAt": "2026-12-21",
       "status": "new",
-      "total": 125,
-      "id": "FHki3D-8XpU"
-    }
-  ],
-  "users": [
-    {
-      "id": "1",
-      "login": "admin",
-      "name": "Администратор",
-      "role": "admin",
-      "salt": "a3f1c9e07b2d4a58",
-      "passwordHash": "e76f52b02810f2900a3806b1caa0ce1e179b6773e017a18f8ce1fc661bc39f17",
-      "createdAt": "2026-12-20"
+      "total": 900,
+      "id": "Dxg8__PefKQ"
     },
     {
-      "login": "test_user",
-      "name": "Test",
-      "role": "user",
-      "salt": "07ed248467e90ee1",
-      "passwordHash": "39075f98e60b3b358a46267776a77f0ccf76da2cfb0865aff8bdfdb166f1e939",
-      "createdAt": "2026-12-20",
-      "id": "FYM3-g7vpss"
-    },
-    {
-      "login": "dima",
-      "name": "Дмитрий",
-      "role": "user",
-      "salt": "1ad2c665002b6cb5",
-      "passwordHash": "28f8acf22d5d015bd824d2652e29c28aa41925be2ddc5a1993145abf9a55e8a3",
+      "number": 9,
+      "client": "123",
+      "phone": "+373 778 92 812",
+      "email": "",
+      "productId": "6",
+      "quantity": 100,
+      "format": "Стандарт, 3 блока",
+      "paper": "Мелованная 130 г/м²",
+      "deadline": "2026-12-31",
+      "comment": "",
       "createdAt": "2026-12-21",
-      "id": "V4ATZNxYRo4"
+      "status": "new",
+      "total": 2200,
+      "id": "ozbcrj9507M"
+    },
+    {
+      "number": 10,
+      "client": "Матвей Лесниковский",
+      "phone": "+373 778 76 894",
+      "email": "",
+      "productId": "8",
+      "quantity": 20,
+      "format": "А5",
+      "paper": "Мелованная 115 г/м²",
+      "deadline": "2027-01-05",
+      "comment": "",
+      "createdAt": "2026-12-21",
+      "status": "new",
+      "total": 1900,
+      "id": "fR0rSEq9vyU",
+      "bitrixLeadId": 5
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
