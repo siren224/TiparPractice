@@ -538,6 +538,26 @@
       "available": true
     }
   ],
+  "users": [
+    {
+      "id": "1",
+      "login": "admin",
+      "name": "Администратор",
+      "role": "admin",
+      "salt": "a3f1c9e07b2d4a58",
+      "passwordHash": "e76f52b02810f2900a3806b1caa0ce1e179b6773e017a18f8ce1fc661bc39f17",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "login": "test_user",
+      "name": "Test",
+      "role": "user",
+      "salt": "07ed248467e90ee1",
+      "passwordHash": "39075f98e60b3b358a46267776a77f0ccf76da2cfb0865aff8bdfdb166f1e939",
+      "createdAt": "2026-12-20",
+      "id": "FYM3-g7vpss"
+    }
+  ],
   "orders": [
     {
       "id": "1",
@@ -669,22 +689,6 @@
     },
     {
       "number": 9,
-      "client": "123",
-      "phone": "+373 778 92 812",
-      "email": "",
-      "productId": "6",
-      "quantity": 100,
-      "format": "Стандарт, 3 блока",
-      "paper": "Мелованная 130 г/м²",
-      "deadline": "2026-12-31",
-      "comment": "",
-      "createdAt": "2026-12-21",
-      "status": "new",
-      "total": 2200,
-      "id": "ozbcrj9507M"
-    },
-    {
-      "number": 10,
       "client": "Матвей Лесниковский",
       "phone": "+373 778 76 894",
       "email": "",
@@ -699,6 +703,40 @@
       "total": 1900,
       "id": "fR0rSEq9vyU",
       "bitrixLeadId": 5
+    },
+    {
+      "number": 10,
+      "client": "Сергей Федоров",
+      "phone": "+373 778 86 095",
+      "email": "",
+      "productId": "8",
+      "quantity": 20,
+      "format": "А5",
+      "paper": "Офсет 80 г/м²",
+      "deadline": "2027-01-06",
+      "comment": "",
+      "createdAt": "2026-12-22",
+      "status": "new",
+      "total": 1900,
+      "id": "pYNH3pyohXA",
+      "bitrixLeadId": 7
+    },
+    {
+      "number": 11,
+      "client": "Евгений",
+      "phone": "+373 778 76 894",
+      "email": "",
+      "productId": "20",
+      "quantity": 200,
+      "format": "По размерам клиента",
+      "paper": "Картон 300 г/м²",
+      "deadline": "2027-01-04",
+      "comment": "",
+      "createdAt": "2026-12-22",
+      "status": "in_progress",
+      "total": 1100,
+      "id": "xajovKZxaVQ",
+      "bitrixLeadId": 9
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
