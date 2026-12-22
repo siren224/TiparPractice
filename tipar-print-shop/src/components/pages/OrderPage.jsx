@@ -9,6 +9,7 @@ import Card from "../ui/Card.jsx";
 import Field from "../ui/Field.jsx";
 import Button, { buttonClass } from "../ui/Button.jsx";
 import DataState from "../ui/DataState.jsx";
+import { sendToBitrix } from "../../api/bitrix.js";
 
 const base =
   "w-full rounded-xl border bg-surface-2 px-4 py-2.5 text-sm outline-none transition focus:ring-2 focus:ring-primary/30";
@@ -163,7 +164,7 @@ function OrderForm({ products }) {
         status: "new",
         total: Math.round(total * 100) / 100,
       });
-      sendToBitrix(order, product).catch(() => {});
+      sendToBitrix(order, product).catch(console.error);
       setCreated(order);
     } catch (err) {
       setError(err.message);

@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Navigate, useLocation, useNavigate } from "react-router-dom";
-import { isAdmin, signIn } from "../../auth/auth.js";
+import { Link, Navigate, useLocation } from "react-router-dom";
+import { useAuth } from "../../auth/useAuth.js";
 import Card from "../ui/Card.jsx";
 import Field from "../ui/Field.jsx";
 import Button from "../ui/Button.jsx";
@@ -9,23 +9,33 @@ const input =
   "w-full rounded-xl border border-line bg-surface-2 px-4 py-2.5 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/30";
 
 function LoginPage() {
-  const navigate = useNavigate();
+  const { user, isAdmin, loading, signIn } = useAuth();
   const location = useLocation();
   const [form, setForm] = useState({ login: "", password: "" });
   const [errors, setErrors] = useState({});
+  const [submitting, setSubmitting] = useState(false);
 
-  if (isAdmin()) return <Navigate to="/admin" replace />;
+  if (loading) return null;
+  if (user)
+    return (
+      <Navigate to={location.state?.from ?? (isAdmin ? "/admin" : "/")} replace />
+    );
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
     const found = {};
     if (!form.login.trim()) found.login = "Введите логин";
     if (!form.password) found.password = "Введите пароль";
-    if (Object.keys(found).length === 0 && !signIn(form.login.trim(), form.password))
-      found.password = "Неверный логин или пароль";
     setErrors(found);
-    if (Object.keys(found).length === 0)
-      navigate(location.state?.from ?? "/admin", { replace: true });
+    if (Object.keys(found).length > 0) return;
+
+    setSubmitting(true);
+    try {
+      await signIn(form.login, form.password);
+    } catch (err) {
+      setErrors({ password: err.message });
+      setSubmitting(false);
+    }
   }
 
   const handleChange = (e) => {
@@ -36,9 +46,9 @@ function LoginPage() {
   return (
     <section className="mx-auto max-w-md px-4 py-16">
       <Card className="p-6">
-        <h1 className="text-2xl font-semibold">Вход для сотрудников</h1>
+        <h1 className="text-2xl font-semibold">Вход</h1>
         <p className="mt-1 text-sm text-muted">
-          Доступ к админ-панели «Типара».
+          Войдите в свой аккаунт «Типара».
         </p>
         <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
           <Field label="Логин" error={errors.login}>
@@ -60,10 +70,16 @@ function LoginPage() {
               className={input}
             />
           </Field>
-          <Button type="submit" className="w-full">
-            Войти
+          <Button type="submit" className="w-full" disabled={submitting}>
+            {submitting ? "Входим…" : "Войти"}
           </Button>
         </form>
+        <p className="mt-4 text-center text-sm text-muted">
+          Нет аккаунта?{" "}
+          <Link to="/register" state={location.state} className="text-primary hover:underline">
+            Зарегистрироваться
+          </Link>
+        </p>
       </Card>
     </section>
   );

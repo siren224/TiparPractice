@@ -7,6 +7,7 @@
     "dev": "vite",
     "bitrix": "node --env-file=.env server/bitrix.js",
     "build": "tsc -b && vite build",
+    "bitrix": "node --env-file=.env server/bitrix.js",
     "server": "json-server db.json -p 3001",
     "lint": "eslint .",
     "preview": "vite preview"

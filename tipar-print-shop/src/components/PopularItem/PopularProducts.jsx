@@ -28,23 +28,23 @@ function PopularProducts() {
       loader={<p className="py-20 text-center text-muted">Загрузка...</p>}
     >
       <section>
-      <h2
-        className="text-3xl 
+        <h2
+          className="text-3xl 
                 font-heading
                 text-center
                 mb-6"
-      >
-        Популярная продукция
-      </h2>
-      <div
-        className="relative 
+        >
+          Популярная продукция
+        </h2>
+        <div
+          className="relative 
                 max-w-6xl
                 mx-auto
                 px-4"
-      >
-        <button
-          onClick={() => scroll(-1)}
-          className="absolute 
+        >
+          <button
+            onClick={() => scroll(-1)}
+            className="absolute 
                     rounded-xl
                     inset-y-0 
                     left-3.5 
@@ -61,12 +61,12 @@ function PopularProducts() {
                     hover:bg-surface-2
                     hover:border-line
                     active:scale-95"
-        >
-          ←
-        </button>
-        <div
-          ref={listRef}
-          className="flex 
+          >
+            ←
+          </button>
+          <div
+            ref={listRef}
+            className="flex 
                     gap-6
                     overflow-x-auto 
                     snap-x 
@@ -74,23 +74,23 @@ function PopularProducts() {
                     py-2
                     max-w-5xl
                     mx-auto"
-        >
-          {products.map((product) => (
-            <ProductItem
-              name={product.name}
-              key={product.id}
-              id={product.id}
-              image={product.image}
-              price={product.price}
-              category={product.category}
-              available={product.available}
-              className="shrink-0 snap-start w-[85%] sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] xl:w-[calc(25%-18px)]"
-            />
-          ))}
-        </div>
-        <button
-          onClick={() => scroll(1)}
-          className="absolute 
+          >
+            {products.slice(0, 9).map((product) => (
+              <ProductItem
+                name={product.name}
+                key={product.id}
+                id={product.id}
+                image={product.image}
+                price={product.price}
+                category={product.category}
+                available={product.available}
+                className="shrink-0 snap-start w-[85%] sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] xl:w-[calc(25%-18px)]"
+              />
+            ))}
+          </div>
+          <button
+            onClick={() => scroll(1)}
+            className="absolute 
                     rounded-xl
                     inset-y-0 
                     right-3.5 
@@ -107,10 +107,10 @@ function PopularProducts() {
                     hover:bg-surface-2
                     hover:border-line
                     active:scale-95"
-        >
-          →
-        </button>
-      </div>
+          >
+            →
+          </button>
+        </div>
       </section>
     </DataState>
   );

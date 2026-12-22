@@ -1,14 +1,15 @@
 import { Link, useNavigate } from "react-router-dom";
 import { ArrowLeft, LogOut, Menu } from "lucide-react";
-import { signOut } from "../../../auth/auth.js";
+import { useAuth } from "../../../auth/useAuth.js";
 import Brand from "../../Header/Brand.jsx";
 import ThemeToggle from "../../Header/ThemeToggle.jsx";
 
 function AdminHeader({ onMenu }) {
   const navigate = useNavigate();
+  const { signOut } = useAuth();
   const logout = () => {
     signOut();
-    navigate("/login", { replace: true });
+    navigate("/", { replace: true });
   };
 
   return (
